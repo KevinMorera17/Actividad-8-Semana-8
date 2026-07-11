@@ -1,0 +1,6 @@
+iouname -a: muestra informacion del sistema operativo, el kernel y la
+arquitectura del equipo.
+whoami: muestra el nombre del usuario que esta utilizando el sistema.
+RTA: porque permite verificar el sistema operativo, identificar el 
+usuario activo, solucionar problemas y administrar el servidor de
+forma segura y eficiente.

@@ -1,0 +1,5 @@
+durante esta semana aprendi la importancia de linux y de los comandos
+basicos para administrar archivos y carpetas. tambien comprendi que la
+seguridad digital es fundamental para proteger la seguridad digital es
+fundamental para proteger la informacion de los usuarios. conocer el 
+sistema y aplicar buenas practicas ayuda a prevenir errores y ataques.
